@@ -21,6 +21,6 @@ Twelve field guides for investigating CTF evidence on Linux. If you have an unfa
 
 For a first lab, download the Part 3 capture and work through section 16 of the network guide. The solutions use the capture’s original filename.
 
-For Parts 6–12, extract the topic’s offline ZIP into a fresh directory. Run the guide’s practice commands from the extracted folder containing the field guide. Each ZIP includes the exercise evidence and solutions. Extract the entire Part 10 pack so the Git exercise has its hidden history.
+For Parts 6–12, extract the topic’s offline ZIP into a fresh directory. Start in the extracted folder containing the field guide. When an example uses a bare filename such as `case_01_layers.zip` or `case_01_morse.wav`, run it from the practice directory containing that file. Each ZIP includes the exercise evidence and solutions. Extract the entire Part 10 pack so the Git exercise has its hidden history.
 
 Parts 1, 2, 4 and 5 provide reference material and worked commands. Supply your own evidence when an example calls for an image or memory dump. The Part 4 ZIP contains the companion guide and quick reference.
