@@ -1,6 +1,6 @@
 # CTF Forensics Cheat Sheet
 
-Twelve field guides for investigating CTF evidence on Linux. If you have an unfamiliar artifact, start with the [forensics decision tree](12-mixed-forensics/CTF_Forensics_All_12_Parts_Decision_Tree.md).
+Twelve forensics field guides plus a privilege escalation guide for authorized CTF labs. If you have an unfamiliar artifact, start with the [forensics decision tree](12-mixed-forensics/CTF_Forensics_All_12_Parts_Decision_Tree.md).
 
 | Part | Field guide | Command reference | Companion material |
 | ---: | --- | --- | --- |
@@ -16,6 +16,7 @@ Twelve field guides for investigating CTF evidence on Linux. If you have an unfa
 | 10 | [Documents, email and Git](10-documents-email-and-git/Guide.md) | [Quick reference](10-documents-email-and-git/Quick_Reference.md) | [Offline ZIP](10-documents-email-and-git/CTF_Forensics_Part_10_Offline_Pack.zip) |
 | 11 | [Encoding and cryptography](11-encoding-and-cryptography/CTF_Forensics_Part_11_Encoding_Cryptography_Obfuscation.md) | [Quick reference](11-encoding-and-cryptography/CTF_Forensics_Part_11_Quick_Reference.md) | [Offline ZIP](11-encoding-and-cryptography/CTF_Forensics_Part_11_Offline_Pack.zip) |
 | 12 | [Mixed cases, firmware and Android](12-mixed-forensics/CTF_Forensics_Part_12_Advanced_Mixed_Forensics.md) | [Quick reference](12-mixed-forensics/CTF_Forensics_Part_12_Quick_Reference.md) | [Offline ZIP](12-mixed-forensics/CTF_Forensics_Part_12_Offline_Pack.zip) |
+| 13 | [CTF privilege escalation methods](13-privilege-escalation/CTF_Privilege_Escalation_Methods.md) | [Quick reference](13-privilege-escalation/CTF_Privilege_Escalation_Quick_Reference.md) | — |
 
 ## Working through the exercises
 
